@@ -1,0 +1,22 @@
+# Maven build output
+target/
+*.class
+
+# TestNG reports (generated at runtime)
+test-output/
+
+# IDE files
+.idea/
+*.iml
+.eclipse/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Config with credentials — do not push passwords to GitHub
+# Uncomment below line if you want to hide config
+# src/test/resources/config.properties

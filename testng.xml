@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    OrangeHRM Automation Test Suite
+    Run all 4 modules: Login, PIM, Leave, Admin
+    Run with: mvn test
+-->
+<suite name="OrangeHRM_TestSuite" verbose="1">
+
+    <!-- ===== LOGIN MODULE ===== -->
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ===== PIM MODULE ===== -->
+    <test name="PIM - Employee Management Tests">
+        <classes>
+            <class name="tests.PIMTest"/>
+        </classes>
+    </test>
+
+    <!-- ===== LEAVE MODULE ===== -->
+    <test name="Leave Management Tests">
+        <classes>
+            <class name="tests.LeaveTest"/>
+        </classes>
+    </test>
+
+    <!-- ===== ADMIN MODULE ===== -->
+    <test name="Admin - User Management Tests">
+        <classes>
+            <class name="tests.AdminTest"/>
+        </classes>
+    </test>
+
+</suite>
